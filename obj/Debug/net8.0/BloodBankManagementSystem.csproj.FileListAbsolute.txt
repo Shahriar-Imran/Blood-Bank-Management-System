@@ -1,0 +1,430 @@
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\appsettings.Development.json
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\appsettings.json
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.staticwebassets.runtime.json
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.staticwebassets.endpoints.json
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.exe
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.deps.json
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.runtimeconfig.json
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.pdb
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.AssemblyInfoInputs.cache
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.AssemblyInfo.cs
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.csproj.CoreCompileInputs.cache
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.MvcApplicationPartsAssemblyInfo.cache
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.RazorAssemblyInfo.cache
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.RazorAssemblyInfo.cs
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\scopedcss\bundle\BloodBankManagementSystem.styles.css
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\scopedcss\projectbundle\BloodBankManagementSystem.bundle.scp.css
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.build.json
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.development.json
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.BloodBankManagementSystem.Microsoft.AspNetCore.StaticWebAssets.props
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.BloodBankManagementSystem.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.build.BloodBankManagementSystem.props
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BloodBankManagementSystem.props
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BloodBankManagementSystem.props
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.pack.json
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\refint\BloodBankManagementSystem.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.pdb
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.genruntimeconfig.cache
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\ref\BloodBankManagementSystem.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.csproj.AssemblyReference.cache
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\EntityFramework.SqlServer.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\EntityFramework.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.CodeDom.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Data.SqlClient.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\C# Programs\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBan.B120C580.Up2Date
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\appsettings.Development.json
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\appsettings.json
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.staticwebassets.runtime.json
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.staticwebassets.endpoints.json
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.exe
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.deps.json
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.runtimeconfig.json
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.pdb
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Azure.Core.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Azure.Identity.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\EntityFramework.SqlServer.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\EntityFramework.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Humanizer.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.CodeDom.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Composition.Convention.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Composition.Hosting.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Composition.Runtime.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Composition.TypedParts.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Data.SqlClient.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.IO.Pipelines.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Memory.Data.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Text.Json.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.csproj.AssemblyReference.cache
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.AssemblyInfoInputs.cache
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.AssemblyInfo.cs
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.csproj.CoreCompileInputs.cache
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.MvcApplicationPartsAssemblyInfo.cache
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.RazorAssemblyInfo.cache
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.RazorAssemblyInfo.cs
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\scopedcss\bundle\BloodBankManagementSystem.styles.css
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\scopedcss\projectbundle\BloodBankManagementSystem.bundle.scp.css
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.build.json
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.development.json
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.BloodBankManagementSystem.Microsoft.AspNetCore.StaticWebAssets.props
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.BloodBankManagementSystem.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.build.BloodBankManagementSystem.props
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BloodBankManagementSystem.props
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BloodBankManagementSystem.props
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.pack.json
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBan.B120C580.Up2Date
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\refint\BloodBankManagementSystem.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.pdb
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.genruntimeconfig.cache
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\ref\BloodBankManagementSystem.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.ClientModel.dll
+F:\C# Programs\CopyOfBBMS\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Formats.Asn1.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\appsettings.Development.json
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\appsettings.json
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.staticwebassets.endpoints.json
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.staticwebassets.runtime.json
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.exe
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.deps.json
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.runtimeconfig.json
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\BloodBankManagementSystem.pdb
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Azure.Core.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Azure.Identity.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\EntityFramework.SqlServer.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\EntityFramework.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Humanizer.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.ClientModel.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.CodeDom.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Composition.Convention.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Composition.Hosting.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Composition.Runtime.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Composition.TypedParts.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Data.SqlClient.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Formats.Asn1.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.IO.Pipelines.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Memory.Data.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Text.Json.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-arm64\native\sni.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-x64\native\sni.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win-x86\native\sni.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.csproj.AssemblyReference.cache
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.AssemblyInfoInputs.cache
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.AssemblyInfo.cs
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.csproj.CoreCompileInputs.cache
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.MvcApplicationPartsAssemblyInfo.cache
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.RazorAssemblyInfo.cache
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.RazorAssemblyInfo.cs
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\scopedcss\bundle\BloodBankManagementSystem.styles.css
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\scopedcss\projectbundle\BloodBankManagementSystem.bundle.scp.css
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.build.json
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.development.json
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.BloodBankManagementSystem.Microsoft.AspNetCore.StaticWebAssets.props
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.BloodBankManagementSystem.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.build.BloodBankManagementSystem.props
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BloodBankManagementSystem.props
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BloodBankManagementSystem.props
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.pack.json
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBan.B120C580.Up2Date
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\refint\BloodBankManagementSystem.dll
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.pdb
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\BloodBankManagementSystem.genruntimeconfig.cache
+F:\BCSE\CSC-439,440\BloodBankManagementSystem\BloodBankManagementSystem\obj\Debug\net8.0\ref\BloodBankManagementSystem.dll

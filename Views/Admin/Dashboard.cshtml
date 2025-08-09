@@ -1,0 +1,94 @@
+﻿@{
+    ViewBag.Title = "Admin Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    // Example data, replace with real data from your controller
+    var totalUsers = ViewBag.TotalUsers ?? 0;
+    var totalDonations = ViewBag.TotalDonations ?? 0;
+    var bloodStockLabels = ViewBag.BloodStockLabels ?? new[] { "A+", "B+", "O+", "AB+" };
+    var bloodStockData = ViewBag.BloodStockData ?? new[] { 10, 8, 15, 5 };
+    var donationStatusLabels = ViewBag.DonationStatusLabels ?? new[] { "Pending", "Approved", "Completed" };
+    var donationStatusData = ViewBag.DonationStatusData ?? new[] { 5, 7, 20 };
+}
+
+<!-- Chart.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<div class="min-h-screen bg-gradient-to-br from-[#0f2027] via-[#203a43] to-[#2c5364] flex flex-col items-center justify-center px-4 py-8">
+    <h2 class="text-4xl font-bold text-white mb-10 text-center">Admin Dashboard</h2>
+
+    <!-- Navigation Links -->
+    <div class="backdrop-blur-xl bg-white/10 border border-white/20 rounded-xl shadow-lg w-full max-w-sm p-8 space-y-6 m-8">
+        <a href="@Url.Action("ViewDonationRequests", "Admin")"
+           class="block text-center bg-gradient-to-r from-blue-600 to-blue-800 hover:from-blue-700 hover:to-blue-900 text-white font-semibold py-4 rounded-lg shadow-md transition-transform hover:scale-105 text-xl">
+            View Donation Requests
+        </a>
+        <a href="@Url.Action("ChangePassword", "Admin")"
+           class="block text-center bg-gradient-to-r from-yellow-500 to-yellow-700 hover:from-yellow-600 hover:to-yellow-800 text-white font-semibold py-4 rounded-lg shadow-md transition-transform hover:scale-105 text-xl">
+            Change Password
+        </a>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10 w-full max-w-4xl">
+        <div class="bg-white/20 rounded-lg p-6 text-center shadow-lg">
+            <div class="text-2xl font-bold text-white">@totalUsers</div>
+            <div class="text-white">Total Users</div>
+        </div>
+        <div class="bg-white/20 rounded-lg p-6 text-center shadow-lg">
+            <div class="text-2xl font-bold text-white">@totalDonations</div>
+            <div class="text-white">Total Donations</div>
+        </div>
+    </div>
+
+    <!-- Charts -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-4xl mb-10">
+        <div class="bg-white/20 rounded-lg p-6 shadow-lg">
+            <h3 class="text-white text-lg mb-4">Blood Stock by Type</h3>
+            <canvas id="bloodStockChart"></canvas>
+        </div>
+        <div class="bg-white/20 rounded-lg p-6 shadow-lg">
+            <h3 class="text-white text-lg mb-4">Donation Status Distribution</h3>
+            <canvas id="donationStatusChart"></canvas>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Blood Stock Bar Chart
+    const bloodStockCtx = document.getElementById('bloodStockChart').getContext('2d');
+    new Chart(bloodStockCtx, {
+        type: 'bar',
+        data: {
+            labels: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(bloodStockLabels)),
+            datasets: [{
+                label: 'Units Available',
+                data: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(bloodStockData)),
+                backgroundColor: 'rgba(59, 130, 246, 0.7)'
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: { legend: { display: false } }
+        }
+    });
+
+    // Donation Status Pie Chart
+    const donationStatusCtx = document.getElementById('donationStatusChart').getContext('2d');
+    new Chart(donationStatusCtx, {
+        type: 'pie',
+        data: {
+            labels: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(donationStatusLabels)),
+            datasets: [{
+                data: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(donationStatusData)),
+                backgroundColor: [
+                    'rgba(251, 191, 36, 0.7)',
+                    'rgba(34, 197, 94, 0.7)',
+                    'rgba(139, 92, 246, 0.7)'
+                ]
+            }]
+        },
+        options: {
+            responsive: true
+        }
+    });
+</script>

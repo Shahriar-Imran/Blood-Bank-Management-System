@@ -1,0 +1,73 @@
+﻿@{
+    ViewBag.Title = "Blood Availability";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="min-h-screen bg-gradient-to-br from-[#0f2027] via-[#203a43] to-[#2c5364] text-white py-8 px-4">
+    <div class="max-w-6xl mx-auto">
+
+        <!-- Header -->
+        <div class="flex justify-between items-center backdrop-blur-lg bg-white/10 border border-white/20 rounded-xl shadow-lg p-6 mb-8">
+            <h2 class="text-2xl font-bold">🩸 Blood Availability</h2>
+            <div class="flex gap-2">
+                <a href="@Url.Action("Dashboard", "User")" class="px-4 py-2 rounded-md bg-white/15 hover:bg-white/30 border border-white/25 transition-all duration-200">
+                    🏠 Dashboard
+                </a>
+                <a href="@Url.Action("Logout", "Account")" class="px-4 py-2 rounded-md bg-white/15 hover:bg-white/30 border border-white/25 transition-all duration-200">
+                    🚪 Logout
+                </a>
+            </div>
+        </div>
+
+        <!-- Blood Donor Table -->
+        <div class="backdrop-blur-xl bg-white/5 border border-white/15 rounded-xl shadow-xl p-6">
+            @{
+                var pendingRequestedDonorIds = ViewBag.PendingRequestedDonorIds as List<int> ?? new List<int>();
+                var currentUserId = ViewBag.CurrentUserId as int? ?? 0;
+            }
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-separate border-spacing-y-2">
+                    <thead class="bg-white/15 text-white">
+                        <tr>
+                            <th class="py-3 px-4">Name</th>
+                            <th class="py-3 px-4">Blood Group</th>
+                            <th class="py-3 px-4">Phone</th>
+                            <th class="py-3 px-4">Email</th>
+                            <th class="py-3 px-4 text-center">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var donor in ViewBag.BloodDonors as List<BloodBankManagementSystem.Models.User>)
+                        {
+                            <tr class="hover:bg-white/10 transition-all">
+                                <td class="py-2 px-4">@donor.Name</td>
+                                <td class="py-2 px-4 font-semibold">@donor.BloodGroup</td>
+                                <td class="py-2 px-4">@donor.Phone</td>
+                                <td class="py-2 px-4">@donor.Email</td>
+                                <td class="py-2 px-4 text-center">
+                                    @if (donor.UserId == currentUserId)
+                                    {
+                                        <span class="inline-block bg-white/20 text-gray-300 px-3 py-1 rounded cursor-not-allowed">Own Account</span>
+                                    }
+                                    else if (pendingRequestedDonorIds.Contains(donor.UserId))
+                                    {
+                                        <span class="inline-block bg-white/20 text-gray-300 px-3 py-1 rounded cursor-not-allowed">Request Sent</span>
+                                    }
+                                    else
+                                    {
+                                        <a href="@Url.Action("RequestDonor", "User", new { donorId = donor.UserId })"
+                                           class="inline-block bg-gradient-to-r from-blue-400 to-blue-700 hover:from-blue-500 hover:to-blue-600 text-white font-medium px-4 py-1.5 rounded transition-all shadow-md hover:scale-105">
+                                            Request
+                                        </a>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</div>

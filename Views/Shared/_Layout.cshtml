@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - Blood Bank Management System</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        html, body {
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen bg-gradient-to-br from-[#0f2027] via-[#203a43] to-[#2c5364] text-white font-sans">
+
+    <!-- Navbar -->
+    <nav class="bg-white/10 backdrop-blur-md border-b border-white/20 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="/Home/Index" class="text-xl font-semibold tracking-wide">🩸 Blood Bank Management System</a>
+            <div class="space-x-6">
+                <a href="/Account/Login" class="text-white/90 hover:text-white transition">Login</a>
+                <a href="/Account/Register" class="text-white/90 hover:text-white transition">Register</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-1 container mx-auto px-4 py-8">
+        @RenderBody()
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white/10 backdrop-blur-md border-t border-white/20 text-center py-4 mt-auto text-white/80 text-sm">
+        <p>&copy; 2025 Blood Bank Management System</p>
+        <a href="/Admin/EnterPassword" class="underline hover:text-white">Admin Panel</a>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

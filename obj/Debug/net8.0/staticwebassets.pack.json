@@ -1,0 +1,321 @@
+{
+  "Files": [
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\BloodBankManagementSystem.bundle.scp.css",
+      "PackagePath": "staticwebassets\\BloodBankManagementSystem.qswadmnoa4.bundle.scp.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\images\\0a9107f5-e0c7-4253-82f3-2739d069a734_Formal.jpg",
+      "PackagePath": "staticwebassets\\images\\0a9107f5-e0c7-4253-82f3-2739d069a734_Formal.jpg"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\images\\1356423b-4e18-4ab9-ad9f-13b885eb4169_Formal.jpg",
+      "PackagePath": "staticwebassets\\images\\1356423b-4e18-4ab9-ad9f-13b885eb4169_Formal.jpg"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\images\\2de59594-4667-4fa7-9611-5c26a8e2605d_WhatsApp Image 2024-12-03 at 00.30.3.jpg",
+      "PackagePath": "staticwebassets\\images\\2de59594-4667-4fa7-9611-5c26a8e2605d_WhatsApp Image 2024-12-03 at 00.30.3.jpg"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\images\\3abf74bd-cb53-4ad6-a5df-9dfed03269d1_WhatsApp Image 2024-12-03 at 00.30.3.jpg",
+      "PackagePath": "staticwebassets\\images\\3abf74bd-cb53-4ad6-a5df-9dfed03269d1_WhatsApp Image 2024-12-03 at 00.30.3.jpg"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\images\\4433fbe8-0b2f-4ce1-9574-7913c3b4a452_Formal.jpg",
+      "PackagePath": "staticwebassets\\images\\4433fbe8-0b2f-4ce1-9574-7913c3b4a452_Formal.jpg"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\images\\55c0fd14-db2f-4f9f-8485-9d09aab08097_WhatsApp Image 2024-12-03 at 00.30.3.jpg",
+      "PackagePath": "staticwebassets\\images\\55c0fd14-db2f-4f9f-8485-9d09aab08097_WhatsApp Image 2024-12-03 at 00.30.3.jpg"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\images\\5ed1c027-c497-4360-ae3c-1b1ea5e36125_WhatsApp Image 2024-12-03 at 00.30.3.jpg",
+      "PackagePath": "staticwebassets\\images\\5ed1c027-c497-4360-ae3c-1b1ea5e36125_WhatsApp Image 2024-12-03 at 00.30.3.jpg"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\images\\96046f1c-dada-4304-b0c6-7a0f1e3677d3_WhatsApp Image 2024-12-03 at 00.30.3.jpg",
+      "PackagePath": "staticwebassets\\images\\96046f1c-dada-4304-b0c6-7a0f1e3677d3_WhatsApp Image 2024-12-03 at 00.30.3.jpg"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\images\\aa2358f2-49e1-4387-8c9a-f81d35770d5b_Formal.jpg",
+      "PackagePath": "staticwebassets\\images\\aa2358f2-49e1-4387-8c9a-f81d35770d5b_Formal.jpg"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\images\\b3bffb7b-64f1-4fc4-b72e-55296718f188_unnamed.jpg",
+      "PackagePath": "staticwebassets\\images\\b3bffb7b-64f1-4fc4-b72e-55296718f188_unnamed.jpg"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\images\\e36f3fc0-f190-462a-b1c9-a08c5fe9c3ec_IMG_20220703_192222.jpg",
+      "PackagePath": "staticwebassets\\images\\e36f3fc0-f190-462a-b1c9-a08c5fe9c3ec_IMG_20220703_192222.jpg"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\images\\e5c908a8-833f-40c1-adac-eeacc4088c51_WhatsApp Image 2024-12-03 at 00.30.3.jpg",
+      "PackagePath": "staticwebassets\\images\\e5c908a8-833f-40c1-adac-eeacc4088c51_WhatsApp Image 2024-12-03 at 00.30.3.jpg"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\images\\f86f61af-ffbf-480e-8cf9-0f786eacb214_WhatsApp Image 2024-12-03 at 00.30.3.jpg",
+      "PackagePath": "staticwebassets\\images\\f86f61af-ffbf-480e-8cf9-0f786eacb214_WhatsApp Image 2024-12-03 at 00.30.3.jpg"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "F:\\BCSE\\CSC-439,440\\BloodBankManagementSystem\\BloodBankManagementSystem\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BloodBankManagementSystem.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BloodBankManagementSystem.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.BloodBankManagementSystem.props",
+      "PackagePath": "build\\BloodBankManagementSystem.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.BloodBankManagementSystem.props",
+      "PackagePath": "buildMultiTargeting\\BloodBankManagementSystem.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.BloodBankManagementSystem.props",
+      "PackagePath": "buildTransitive\\BloodBankManagementSystem.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
